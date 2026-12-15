@@ -11,6 +11,8 @@ banner: web_banners_02.jpg
 <p>&nbsp;</p>
 
 {% assign filtered_courses = site.courses | where_exp: "course", "course.end_date >= site.time" %}
+
+{% if filtered_courses.size > 0 %}
 {% for course in filtered_courses %}
 <div class="course-area">
   <a href="{{ course.url | prepend: site.baseurl }}" class="coursehead">{{ course.title }}</a> &nbsp; &nbsp; &nbsp;
@@ -22,8 +24,7 @@ banner: web_banners_02.jpg
 		Always open
 	{% else %}
 
-	    {{ course.start_date | date_to_string }} 
-	
+        {{ course.start_date | date_to_string }} 
 	
 		{% assign ed = course.end_date | date: "%Y%m%d" %}
 		{% assign sd = course.start_date | date: "%Y%m%d" %}
@@ -34,20 +35,19 @@ banner: web_banners_02.jpg
 	{% endif %}
 
   </p>  
-        
-
-
+		
   <p>
     {{ course.content | strip_html | truncatewords: 50 }}
   </p>
-
 
   <p>
     <hr/>
   </p>
 </div>
 {% endfor %}
-
+{% else %}
+There are no courses at present.
+{% endif %}
 
 
 
