@@ -22,21 +22,7 @@ be here, you can either:
 
 ### UK national HPC facilties documentation
 
-<div class="row vertical-box">
-  <div class="hidden-xs col-sm-4 align-middle">
-    <a href="https://docs.archer2.ac.uk">
-      <img src="{{ site.baseurl}}/logos/ARCHER2_logo.png" class="center-block img-responsive" />
-    </a>
-  </div>
-  <div class="col-sm-8">
-    <p>
-      <a href="https://docs.archer2.ac.uk">ARCHER2 UK National Supercomputing Service documentation</a>
-      Documentation on how to use the ARCHER2 UK National Supercomputing Service. Includes quick start
-      guides, a detailed User and Best Practice Guide and information on research software, software
-      libraries and tools available on the service.
-    </p>
-  </div>
-</div>
+
 
 <div class="row vertical-box">
   <div class="hidden-xs col-sm-4 align-middle">
